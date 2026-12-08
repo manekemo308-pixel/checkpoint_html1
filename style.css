@@ -1,0 +1,31 @@
+.Kemo{
+    color: red;
+}
+
+#Noirace{
+    color: green;
+}
+
+.menu{
+    display: flex;
+    gap: 135px;
+    list-style: none;
+    padding: 0;
+}
+
+body{
+    font-family: roboto;
+}
+
+section{
+    background-color: aqua;
+}
+
+#Kalabante{
+    color: brown;
+}
+
+img{
+    width: 300px; 
+    height: 100px;
+}
